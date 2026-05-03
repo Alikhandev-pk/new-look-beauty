@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>New Look Beauty Parlour | Premium Salon Peshawar</title>
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Professional Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-flex">
+            <a href="#" class="logo">NEW LOOK<span>.</span></a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#home" onclick="toggleMenu()">Home</a>
+                <a href="#about" onclick="toggleMenu()">About</a>
+                <a href="#services" onclick="toggleMenu()">Services</a>
+                <a href="#gallery" onclick="toggleMenu()">Gallery</a>
+                <a href="#contact" onclick="toggleMenu()">Contact</a>
+            </div>
+
+            <div class="nav-btns">
+                <a href="tel:03275665700" class="btn-call desktop-only">Call Now</a>
+                <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <!-- Hero Background using a working image -->
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="container hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <span class="hero-tag">Peshawar's Premier Salon • Open 24/7</span>
+            <h1>Artistry in <br><i>Natural Beauty</i></h1>
+            <p>Experience world-class grooming, exquisite bridal services, and premium skin care at the heart of Peshawar.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn-primary">Book Appointment</a>
+                <a href="#services" class="btn-glass">View Services</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="section-padding bg-light feature-section">
+        <div class="container">
+            <div class="grid-3">
+                <div class="info-card" data-aos="fade-up">
+                    <div class="icon-circle"><i class="fas fa-clock"></i></div>
+                    <h3>Always Open</h3>
+                    <p>Available 24/7. We match your schedule to ensure you always look your best, day or night.</p>
+                </div>
+                <div class="info-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon-circle"><i class="fas fa-award"></i></div>
+                    <h3>Expert Stylists</h3>
+                    <p>Highly trained professionals specializing in modern bridal artistry and advanced hair styling.</p>
+                </div>
+                <div class="info-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon-circle"><i class="fas fa-leaf"></i></div>
+                    <h3>Premium Products</h3>
+                    <p>We exclusively use high-end, skin-safe, and organic brands for flawless results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional About Section -->
+    <section id="about" class="section-padding">
+        <div class="container about-flex">
+            <!-- Using working Makeup Tray Image -->
+            <div class="about-img" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" 
+                     onerror="this.onerror=null; this.src='https://placehold.co/800x600/c5a059/ffffff?text=New+Look+Beauty';" 
+                     alt="Salon Interior">
+            </div>
+            <div class="about-text" data-aos="fade-left">
+                <span class="sub-title">Who We Are</span>
+                <h2>Redefining Beauty Standards in Peshawar</h2>
+                <div class="divider left-align-mobile"></div>
+                <p>Welcome to <strong>New Look Beauty Parlour</strong>, a sanctuary of elegance and luxury located on Kohat Road, near Civil Colony. We believe that true beauty comes from confidence, and our mission is to help you discover yours.</p>
+                <p>With years of expertise, our dedicated team of stylists and aestheticians provides personalized treatments tailored to your unique features. From flawless bridal transformations to rejuvenating spa therapies, we ensure every detail is perfected. <strong>And because beauty knows no time limits, our doors are open 24 hours a day.</strong></p>
+                
+                <div class="about-stats">
+                    <div class="stat">
+                        <h4>24/7</h4>
+                        <span>Availability</span>
+                    </div>
+                    <div class="stat">
+                        <h4>10+</h4>
+                        <span>Expert Stylists</span>
+                    </div>
+                    <div class="stat">
+                        <h4>100%</h4>
+                        <span>Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expanded Premium Services Section -->
+    <section id="services" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-title">What We Offer</span>
+                <h2>Premium Services</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="services-wrapper">
+                <!-- Service 1: Working Brushes Image -->
+                <div class="service-box" data-aos="zoom-in">
+                    <div class="s-img">
+                        <img src="https://images.unsplash.com/photo-1487412942442-8efd70b0c200?auto=format&fit=crop&w=600&q=80" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x400/c5a059/ffffff?text=Bridal+Makeup';" 
+                             alt="Bridal Makeup">
+                    </div>
+                    <div class="s-info">
+                        <h3>Bridal Makeup</h3>
+                        <p>Traditional, Walima, and modern HD celebrity makeup packages.</p>
+                    </div>
+                </div>
+                <!-- Service 2: Working Hair Image -->
+                <div class="service-box" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="s-img">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x400/c5a059/ffffff?text=Hair+Artistry';" 
+                             alt="Hair Artistry">
+                    </div>
+                    <div class="s-info">
+                        <h3>Hair Artistry</h3>
+                        <p>Expert Balayage, Keratin treatments, Extensions, and styling.</p>
+                    </div>
+                </div>
+                <!-- Service 3: Working Makeup Tray Image -->
+                <div class="service-box" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="s-img">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x400/c5a059/ffffff?text=Nail+Couture';" 
+                             alt="Nail Couture">
+                    </div>
+                    <div class="s-info">
+                        <h3>Nail Couture</h3>
+                        <p>Acrylic extensions, gel polish, and custom 3D nail art designs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expanded Portfolio Gallery (Using only 100% working images) -->
+    <section id="gallery" class="gallery-section section-padding">
+        <div class="container">
+            <div class="section-header white" data-aos="fade-up">
+                <span class="sub-title">Our Work</span>
+                <h2>Our Portfolio</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null; this.src='https://placehold.co/600x400/c5a059/ffffff?text=Gallery+1';" alt="Salon Work"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1487412942442-8efd70b0c200?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null; this.src='https://placehold.co/600x400/c5a059/ffffff?text=Gallery+2';" alt="Makeup Brush"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null; this.src='https://placehold.co/600x400/c5a059/ffffff?text=Gallery+3';" alt="Cosmetics"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Smart WhatsApp Form -->
+    <section id="contact" class="section-padding">
+        <div class="container contact-container">
+            <!-- Smart Form -->
+            <div class="contact-form-box" data-aos="fade-right">
+                <h3>Get a Consultation</h3>
+                <p class="form-desc">Fill out the details below and we will instantly connect with you on WhatsApp to confirm your booking.</p>
+                
+                <form id="waForm" onsubmit="sendToWhatsApp(event)">
+                    <div class="input-group">
+                        <input type="text" id="userName" placeholder="Your Full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="tel" id="userPhone" placeholder="Your Phone Number" required>
+                    </div>
+                    <div class="input-group">
+                        <select id="userService" required>
+                            <option value="" disabled selected>Select Service Required</option>
+                            <option value="Bridal Makeup">Bridal Makeup</option>
+                            <option value="Hair Styling & Cut">Hair Styling & Cut</option>
+                            <option value="Skin Treatment / Facial">Skin Treatment / Facial</option>
+                            <option value="Nail Art / Extensions">Nail Art / Extensions</option>
+                            <option value="Massage & Spa">Massage & Spa</option>
+                            <option value="Other">Other Query</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="userMessage" placeholder="Any specific requirements or preferred time? (Optional)"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">
+                        <i class="fab fa-whatsapp" style="margin-right: 8px;"></i> Book via WhatsApp
+                    </button>
+                </form>
+            </div>
+
+            <!-- Studio Details -->
+            <div class="contact-details" data-aos="fade-left">
+                <h2>Visit Our Parlour</h2>
+                <div class="detail-item">
+                    <div class="d-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="d-text">
+                        <strong>Address</strong>
+                        <p>Kohat Rd, near Civil colony, Peshawar, 25000</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="d-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="d-text">
+                        <strong>Phone</strong>
+                        <p>0327 5665700</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="d-icon"><i class="fas fa-clock"></i></div>
+                    <div class="d-text">
+                        <strong>Business Hours</strong>
+                        <p>Open 24 Hours / 7 Days a Week</p>
+                    </div>
+                </div>
+                
+                <!-- Map Embed -->
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3308.2!2d71.55!3d34.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d917!2sPeshawar!5e0!3m2!1sen!2spk!4v1714700000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Chat Button -->
+    <a href="https://wa.me/923275665700" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="desktop-only">Chat with Us</span>
+    </a>
+
+    <!-- Professional Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2 class="logo">NEW LOOK<span>.</span></h2>
+                    <p>Creating beautiful memories and flawless looks in Peshawar. Your comfort and beauty are our top priorities.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Services</a>
+                    <a href="#gallery">Portfolio</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 New Look Beauty Parlour. All Rights Reserved.</p>
+                <!-- Professional Agency Credit -->
+                <div class="agency-credit">
+                    <span class="design-text">Designed & Developed by</span><br>
+                    <span class="dev-name">Ali Khan Dev</span> <span class="separator">|</span> <span class="agency-name">Movonix Solutions</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({ offset: 80, duration: 800, easing: 'ease-out-cubic', once: true });
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            const toggleIcon = document.querySelector('.menu-toggle i');
+            navLinks.classList.toggle('active');
+            
+            if(navLinks.classList.contains('active')) {
+                toggleIcon.classList.remove('fa-bars');
+                toggleIcon.classList.add('fa-times');
+            } else {
+                toggleIcon.classList.remove('fa-times');
+                toggleIcon.classList.add('fa-bars');
+            }
+        }
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Smart Form to WhatsApp Redirect Logic
+        function sendToWhatsApp(event) {
+            event.preventDefault(); // Stop page reload
+
+            // Get Form Values
+            const name = document.getElementById('userName').value.trim();
+            const phone = document.getElementById('userPhone').value.trim();
+            const service = document.getElementById('userService').value;
+            const message = document.getElementById('userMessage').value.trim();
+
+            // WhatsApp Number (Format: Country Code + Number without +)
+            const waNumber = "923275665700"; 
+
+            // Construct Message text
+            let waText = `*Hello New Look Beauty Parlour!* \n\nI would like to book a consultation.\n\n`;
+            waText += `*Name:* ${name}\n`;
+            waText += `*Phone:* ${phone}\n`;
+            waText += `*Service:* ${service}\n`;
+            
+            if(message !== "") {
+                waText += `*Additional Notes:* ${message}\n`;
+            }
+            
+            waText += `\nPlease let me know the available time slots.`;
+
+            // Create WhatsApp URL and redirect
+            const waURL = `https://wa.me/${waNumber}?text=${encodeURIComponent(waText)}`;
+            window.open(waURL, '_blank');
+            
+            // Reset form after sending
+            document.getElementById('waForm').reset();
+        }
+    </script>
+</body>
+</html>
